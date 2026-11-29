@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &5590985501981656436
+--- !u!1 &2959729855391189544
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,8 +8,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 3515071923396813820}
-  - component: {fileID: 2178132183597966200}
+  - component: {fileID: 8979305345512100829}
+  - component: {fileID: 1744506625399113260}
+  - component: {fileID: 7496416500348232945}
   m_Layer: 0
   m_Name: Spawner_Formiga
   m_TagString: Untagged
@@ -17,13 +18,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &3515071923396813820
+--- !u!4 &8979305345512100829
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5590985501981656436}
+  m_GameObject: {fileID: 2959729855391189544}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -32,18 +33,41 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2178132183597966200
+--- !u!114 &1744506625399113260
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5590985501981656436}
-  m_Enabled: 1
+  m_GameObject: {fileID: 2959729855391189544}
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ff6c14a02faab164bb007f2eb9104cdf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GeradorPorEvento
   prefab: {fileID: 3317142760951300056, guid: 46fd3c5b1b7cdf54e9dc9adfdfcb9ae2, type: 3}
-  quantidadeMax: 8
+  quantidadeMax: 10
   quantidadeNorm: 0
+--- !u!114 &7496416500348232945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2959729855391189544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5ebf19a3d3e41842bd9adce9cdd0a94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaDeConstrucao
+  cam: {fileID: 0}
+  popupManager: {fileID: 0}
+  dialogueController: {fileID: 0}
+  camadaTorres:
+    serializedVersion: 2
+    m_Bits: 128
+  camadaparede:
+    serializedVersion: 2
+    m_Bits: 512
+  raioColisao: 0.4
+  limiteTorres: 10
