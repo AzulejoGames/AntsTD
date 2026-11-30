@@ -23,8 +23,13 @@ public class BaseHealth : MonoBehaviour
     [SerializeField] private TMP_Text healthText;
     [SerializeField] private string cenaGameOver = "GameOver";
     [SerializeField] private TMP_Text pontosText;
+    [SerializeField] private int maxPontos = 40;
     public int pontos = 0;
 
+    public void AdicionarPontos(int valor)
+    {
+        pontos = Mathf.Clamp(pontos + valor, 0, maxPontos);
+    }
 
     private void Start()
     {
@@ -34,6 +39,7 @@ public class BaseHealth : MonoBehaviour
     }
     public void  LateUpdate()
     {
+        pontos = Mathf.Clamp(pontos, 0, maxPontos);
         healthText.text = "  " + health.ToString();
         pontosText.text = " Nectar" + pontos.ToString();
 

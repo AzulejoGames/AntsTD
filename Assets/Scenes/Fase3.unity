@@ -5946,7 +5946,7 @@ MonoBehaviour:
     prefabInimigo: {fileID: 6353693256137524337, guid: ca0af8c7447468a46ab63c2acc510639, type: 3}
     quantidade: 3
     taxaDeSpawn: 1
-  tempoEntreOndas: 10
+  tempoEntreOndas: 8
   spawnPoint: {fileID: 4393277729031414290}
   pontosCaminho:
   - {fileID: 1575396929}
@@ -7086,7 +7086,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 220, y: -25}
-  m_SizeDelta: {x: 157.4644, y: 40}
+  m_SizeDelta: {x: 182, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &3967387372786152774
 MonoBehaviour:
