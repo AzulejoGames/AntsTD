@@ -5,7 +5,7 @@ public class AtaqueTower : MonoBehaviour
   
     [SerializeField] private float moveSpeed = 8f;
     [SerializeField] private int damage = 1;
-    
+    [SerializeField] private float maxLifetime = 0.6f;
     private Transform alvo;
     private Rigidbody2D rb;
 
@@ -15,7 +15,10 @@ public class AtaqueTower : MonoBehaviour
        
     }
 
-
+    void Start()
+    {
+        Destroy(gameObject, maxLifetime);
+    }
     public void DefinirAlvo(Transform novoAlvo)
     {
         alvo = novoAlvo;
@@ -47,7 +50,7 @@ public class AtaqueTower : MonoBehaviour
             if (inimigo != null)
             {
                 inimigo.TakeDamage(damage);
-                Debug.Log("Inimigo atingido: " + damage + " de dano");
+               
             }
 
             
