@@ -114,12 +114,8 @@ MonoBehaviour:
   dialogueController: {fileID: 0}
   audioDanoI: {fileID: -2691893717351232228}
   corDano: {r: 1, g: 0, b: 0, a: 1}
-  duracaoEfeito: 0.2
-  intensidadeDano: 0.8
-  shakeDanoIntensidade: 0.2
-  shakeDanoDuracao: 0.15
-  shakeMorteIntensidade: 0.5
-  shakeMorteDuracao: 0.11
+  duracaoEfeito: 0.5
+  intensidadeDano: 1
   vidas: 5
   pontosGanhos: 5
   tempoMorte: 1
@@ -253,7 +249,7 @@ AudioSource:
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 130
+  Priority: 25
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -350,7 +346,7 @@ AudioSource:
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 110
+  Priority: 20
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
