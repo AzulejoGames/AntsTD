@@ -22,8 +22,8 @@ MonoBehaviour:
         m_Calls: []
   - type: 0
     name: Tutor
-    dialogueText: "Est\xE1 \xE9 a formiga Guerreira. Ela vai para cima do inimigo
-      automaticamente, posicione duas delas no meio do caminho dos invasores "
+    dialogueText: "Est\xE1 \xE9 a formiga GUERREIRA. Ela vai para cima do inimigo
+      automaticamente, posicione DUAS delas no meio do caminho dos invasores "
     action:
       m_PersistentCalls:
         m_Calls: []

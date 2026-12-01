@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/MenuT.unity
     guid: fe1cdc641dcc8a04487a173fd874467c
   - enabled: 1
-    path: Assets/Scenes/Fase3.unity
+    path: Assets/Scenes/Fase1.unity
     guid: 39f85c844ee55824e97eed58060fd6aa
   - enabled: 1
     path: Assets/Scenes/Fase1.unity
