@@ -116,10 +116,6 @@ MonoBehaviour:
   corDano: {r: 1, g: 0, b: 0, a: 1}
   duracaoEfeito: 0.2
   intensidadeDano: 0.8
-  shakeDanoIntensidade: 0.2
-  shakeDanoDuracao: 0.15
-  shakeMorteIntensidade: 0.5
-  shakeMorteDuracao: 0.11
   vidas: 5
   pontosGanhos: 7
   tempoMorte: 1
@@ -136,7 +132,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9730ccf388272f926831544dfe7a9cad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDirection
-  moveSpeed: 3.5
+  moveSpeed: 4.5
   pontosCaminho: []
   somPassoI: {fileID: 8432845317345363566}
 --- !u!50 &2138139774320540006
