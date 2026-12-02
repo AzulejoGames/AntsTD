@@ -142,7 +142,7 @@ public class SistemaDeConstrucao : MonoBehaviour
             {
                 if (popupManager != null)
                     popupManager.MostrarAviso(
-                        "Atiradora não pode ser posicionada aqui",
+                        "Atirador não pode ser posicionada aqui",
                         Color.red
                     );
 
