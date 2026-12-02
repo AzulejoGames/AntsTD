@@ -10,10 +10,14 @@ public class SistemaDeConstrucao : MonoBehaviour
     private InputCabeca inputCabeca;
     private BaseHealth baseHealth;
 
+
+    [Header("Restrições de construção")]
+    [SerializeField] private GameObject torreRestrita;
+    [SerializeField] private LayerMask areaRestrita;
     [SerializeField] private LayerMask camadaTorres;
     [SerializeField] private LayerMask camadaparede;
     [SerializeField] private float raioColisao = 0.4f;
-    [SerializeField] private int limiteTorres = 10;
+    
 
     private List<GameObject> torresConstruidas = new List<GameObject>();
 
@@ -58,16 +62,7 @@ public class SistemaDeConstrucao : MonoBehaviour
         // Remove referências de torres que já foram destruídas
         torresConstruidas.RemoveAll(torre => torre == null);
 
-        // Verifica o limite de construções
-        if (torresConstruidas.Count >= limiteTorres)
-        {
-            Debug.Log("Limite de torres atingido!");
-
-            if (popupManager != null)
-                popupManager.MostrarAviso("Limite de torres atingido!", Color.red);
-
-            return;
-        }
+       
         DadosFormigas dadosFormigas =
             torreSelecionada.GetComponent<DadosFormigas>();
 
@@ -133,6 +128,30 @@ public class SistemaDeConstrucao : MonoBehaviour
 
             return;
         }
+        Collider2D[] alvos = Physics2D.OverlapCircleAll(posicao, raioColisao, camadaparede);
+
+        if (torreSelecionada == torreRestrita)
+        {
+            Collider2D[] areas = Physics2D.OverlapCircleAll(
+                posicao,
+                raioColisao,
+                areaRestrita
+            );
+
+            if (areas.Length > 0)
+            {
+                if (popupManager != null)
+                    popupManager.MostrarAviso(
+                        "Atiradora não pode ser posicionada aqui",
+                        Color.red
+                    );
+
+                return;
+            }
+        }
+
+
+
 
         // Constrói a torre
         GameObject novaTorre = Instantiate(

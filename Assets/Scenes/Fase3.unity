@@ -9274,6 +9274,10 @@ MonoBehaviour:
   cam: {fileID: 323178830}
   popupManager: {fileID: 6605862341220962459}
   dialogueController: {fileID: 0}
+  torreRestrita: {fileID: 0}
+  areaRestrita:
+    serializedVersion: 2
+    m_Bits: 0
   camadaTorres:
     serializedVersion: 2
     m_Bits: 128
@@ -9281,7 +9285,6 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 512
   raioColisao: 0.4
-  limiteTorres: 10
 --- !u!114 &6024879109426257669
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9845,7 +9848,7 @@ MonoBehaviour:
     prefabInimigo: {fileID: 6353693256137524337, guid: ca0af8c7447468a46ab63c2acc510639, type: 3}
     quantidade: 3
     taxaDeSpawn: 1
-  tempoEntreOndas: 6
+  tempoEntreOndas: 4
   spawnPoint: {fileID: 9160422708599333643}
   pontosCaminho:
   - {fileID: 686960086}
@@ -10081,7 +10084,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
   m_AnchoredPosition: {x: 0, y: 150}
-  m_SizeDelta: {x: 700, y: 60}
+  m_SizeDelta: {x: 800, y: 70}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &7721976505093305556
 RectTransform:
