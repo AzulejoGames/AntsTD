@@ -117,7 +117,7 @@ MonoBehaviour:
   duracaoEfeito: 0.2
   intensidadeDano: 0.8
   vidas: 5
-  pontosGanhos: 2
+  pontosGanhos: 1
   tempoMorte: 1
   baseAlvo: {fileID: 0}
 --- !u!114 &738673739957640669
@@ -132,7 +132,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9730ccf388272f926831544dfe7a9cad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDirection
-  moveSpeed: 3.5
+  moveSpeed: 4
   pontosCaminho: []
   somPassoI: {fileID: 8432845317345363566}
 --- !u!50 &2138139774320540006

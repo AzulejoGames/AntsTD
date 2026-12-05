@@ -36,7 +36,7 @@ private void FixedUpdate()
             if (inimigo != null)
             {
                 inimigo.TakeDamage(damage);
-                Debug.Log("Inimigo atingido: " + damage + " de dano");
+                
             }
 
             BaseDie();
@@ -66,7 +66,7 @@ private void FixedUpdate()
             {
                 somPassos.Play();
             }
-            Debug.Log("Alvo encontrado: ");
+           
         }
         
     }
@@ -80,7 +80,7 @@ private void FixedUpdate()
             {
                 somPassos.Stop();
             }
-                Debug.Log("Alvo perdido");
+                
          }
      }
     void BaseDie()

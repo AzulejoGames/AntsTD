@@ -71,7 +71,8 @@ MonoBehaviour:
         m_Calls: []
   - type: 0
     name: Tutor
-    dialogueText: Posicione uma dela e coloque mais uma Guerreira no caminho
+    dialogueText: Posicione uma dela em volta do caminho dos inimigos e coloque mais
+      uma GUERREIRA no caminho
     image: {fileID: 0}
     action:
       m_PersistentCalls:

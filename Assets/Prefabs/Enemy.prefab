@@ -117,7 +117,7 @@ MonoBehaviour:
   duracaoEfeito: 0.5
   intensidadeDano: 1
   vidas: 5
-  pontosGanhos: 5
+  pontosGanhos: 3
   tempoMorte: 1
   baseAlvo: {fileID: 0}
 --- !u!114 &738673739957640669

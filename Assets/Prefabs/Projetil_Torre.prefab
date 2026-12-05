@@ -108,6 +108,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AtaqueTower
   moveSpeed: 6
   damage: 2
+  maxLifetime: 0.4
 --- !u!50 &2586062173424348256
 Rigidbody2D:
   serializedVersion: 5

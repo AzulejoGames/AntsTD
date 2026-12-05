@@ -92,6 +92,13 @@ public class EnemyController : MonoBehaviour
         }
     }
 
+    public void Forcar()
+    {
+        if(morreu)
+            return;
+            gameManager = null;
+        Die();
+    }
     void Die()
     {
         // Evita registrar a mesma morte mais de uma vez

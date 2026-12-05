@@ -9046,7 +9046,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 50, y: -27}
+  m_AnchoredPosition: {x: 27.5, y: -50}
   m_SizeDelta: {x: 30, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1781726265130289198
@@ -9306,8 +9306,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 12
-  m_fontSizeBase: 12
+  m_fontSize: 18
+  m_fontSizeBase: 18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -9542,7 +9542,7 @@ MonoBehaviour:
   cenaGameOver: GameOver
   pontosText: {fileID: 2238483199654782294}
   maxPontos: 40
-  pontos: 20
+  pontos: 17
 --- !u!224 &2824127458399490382
 RectTransform:
   m_ObjectHideFlags: 0
@@ -11351,8 +11351,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 102, y: -20}
-  m_SizeDelta: {x: 157.46442, y: 40}
+  m_AnchoredPosition: {x: 105.149445, y: -40}
+  m_SizeDelta: {x: 249.6142, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6995782383278399502
 CanvasRenderer:
