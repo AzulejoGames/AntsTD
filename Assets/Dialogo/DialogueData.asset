@@ -17,6 +17,7 @@ MonoBehaviour:
     name: Tutor
     dialogueText: "Ol\xE1 Novato! voc\xEA foi escalado para proteger o nosso Formigueiro,
       Vou te apresentar nossas soldados"
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
@@ -24,12 +25,14 @@ MonoBehaviour:
     name: Tutor
     dialogueText: "Est\xE1 \xE9 a formiga GUERREIRA. Ela vai para cima do inimigo
       automaticamente, posicione DUAS delas no meio do caminho dos invasores "
+    image: {fileID: -1743695882478570315, guid: efbf4553ceaaab54197ec3ae86570650, type: 3}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 2
     name: Tutor
     dialogueText: 
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
@@ -38,12 +41,14 @@ MonoBehaviour:
     dialogueText: '
 
 '
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 0
     name: Tutor
     dialogueText: "Muito bem! Agora veja ela entrando em a\xE7\xE3o contra os invasores\n"
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
@@ -52,49 +57,57 @@ MonoBehaviour:
     dialogueText: '
 
 '
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 0
     name: Tutor
-    dialogueText: Muito Bem! Agora deixe eu te apresentar a nossa Atiradora. Ela
+    dialogueText: Muito Bem! Agora deixe eu te apresentar a nossa ATIRADORA. Ela
       tem um longo alcance bem forte mais um pouco lenta
+    image: {fileID: -7931554260482826017, guid: 1423b253cb3369a4185a739a7c5ebc4d, type: 3}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 0
     name: Tutor
     dialogueText: Posicione uma dela e coloque mais uma Guerreira no caminho
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 2
     name: Tutor
     dialogueText: 
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 2
     name: Tutor
     dialogueText: 
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 0
     name: Tutor
     dialogueText: "Perfeito!Agora veja elas em a\xE7\xE3o"
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 3
     name: Tutor
     dialogueText: "Perfeito!Agora veja elas em a\xE7\xE3o"
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []
   - type: 0
     name: Tutor
     dialogueText: "Muito Bem! Agora o resto \xE9 com voc\xEA, ven\xE7a!!"
+    image: {fileID: 0}
     action:
       m_PersistentCalls:
         m_Calls: []

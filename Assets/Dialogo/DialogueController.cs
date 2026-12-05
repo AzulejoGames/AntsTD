@@ -16,6 +16,7 @@ public class DialogueController : MonoBehaviour
 
     [Header("UI")]
     [SerializeField] private GameObject dialoguePanel;
+    [SerializeField] private UnityEngine.UI.Image tutorialImage;
     [SerializeField] private TMP_Text nameText;
     [SerializeField] private TMP_Text dialogueText;
 
@@ -59,6 +60,15 @@ public class DialogueController : MonoBehaviour
 
                     nameText.text = etapa.name;
 
+                     if (etapa.image != null)
+                        {
+                            tutorialImage.sprite = etapa.image;
+                            tutorialImage.gameObject.SetActive(true);
+                        }
+                        else
+                        {
+                            tutorialImage.gameObject.SetActive(false);
+}
                     TypeText(etapa.dialogueText);
 
                     aguardandoContinuar = true;

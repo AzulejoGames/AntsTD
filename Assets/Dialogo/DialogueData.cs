@@ -12,6 +12,7 @@ public struct Dialogue
 
     [TextArea(5, 10)]
     public string dialogueText;
+     public Sprite image;
 
     public UnityEvent action;
 }
