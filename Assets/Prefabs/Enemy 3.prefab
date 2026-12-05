@@ -116,7 +116,7 @@ MonoBehaviour:
   corDano: {r: 1, g: 0, b: 0, a: 1}
   duracaoEfeito: 0.2
   intensidadeDano: 0.8
-  vidas: 25
+  vidas: 20
   pontosGanhos: 5
   tempoMorte: 1
   baseAlvo: {fileID: 0}
